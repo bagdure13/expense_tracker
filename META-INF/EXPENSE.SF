@@ -1,0 +1,68 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA-256-Digest-Manifest: LyKBcz0vegNB7g3/x4S1ZfwDYXOjhjr8PUn5oxSbCAw=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA-256-Digest: 8CHuR62vacDOuHjZ01gZEEG2xlbROCtg/zDBsT0IucA=
+
+Name: assets/www/analysis-ui.js
+SHA-256-Digest: +O4u5aDQ11IeFCXmEwKfr0hS+aLXouvug125nQF7qHQ=
+
+Name: assets/www/analysis.js
+SHA-256-Digest: SQGknBfRgSDxWCiKoYUyhBjFL0ZPH5CB4zUYYxvC/HU=
+
+Name: assets/www/app.js
+SHA-256-Digest: LggMSq+xntv+Z+fgeYKh/c6QfJJVrbFs17NAhO0clx8=
+
+Name: assets/www/categories.js
+SHA-256-Digest: 9POGnsvGmgk0idkLg0lz+rrTk1a601QHrfi9Nw626Ks=
+
+Name: assets/www/chart.js
+SHA-256-Digest: 3rHixju5SUIoKcSI8NGQxtjcm0gCPS0KU+N4oW3gV/A=
+
+Name: assets/www/icons/icon-192.png
+SHA-256-Digest: THB0ZaBzw6xiEWLZoxvAYjSvg34nNS8IJF/0fzzZLWU=
+
+Name: assets/www/icons/icon-512.png
+SHA-256-Digest: xHNDtCA5YLP1W1ax27d2A0gfi9G28+dVFxwa3vg0Mp0=
+
+Name: assets/www/icons/logo.png
+SHA-256-Digest: CdRIWIHZZtED2APiKorwWWT5aW7Ym9xMukmIlTxqNP0=
+
+Name: assets/www/index.html
+SHA-256-Digest: 2h9X6TXU3dg6cz4mi6qy2sJSacdoP6c2XNYGsfk8Pfw=
+
+Name: assets/www/local-api.js
+SHA-256-Digest: iQZxDPSKJHcPmFRZg9ql8TB6KIhZLzknYlXC9HmqG2I=
+
+Name: assets/www/manifest.webmanifest
+SHA-256-Digest: QQxsJ+ExRF78rZNf6YVO7n6Nvc3VyWS8Ahmi4HE/HTc=
+
+Name: assets/www/report.js
+SHA-256-Digest: ZV3umoQMjwtqrOU7bNfIyum3hFUuGTr3upq86qIrv30=
+
+Name: assets/www/styles.css
+SHA-256-Digest: vHol5nwJC6UafJHK65YeOrJVYo3vXtor28FrOP4QbRg=
+
+Name: assets/www/sw.js
+SHA-256-Digest: 0qFbm7baOq49t7Zzm1kuY5EKz0HmfKCuxTkyA44IzSs=
+
+Name: assets/www/theme.js
+SHA-256-Digest: 9oy4b7pfSDjZrJ3mVLP0y9mbKswb8bcbMlXvtdgx94U=
+
+Name: assets/www/vendor/jspdf.plugin.autotable.min.js
+SHA-256-Digest: NAZFa13CyLpTKx5qYAw9mQHCmOBvIPf+dYZaO+/Lnd4=
+
+Name: assets/www/vendor/jspdf.umd.min.js
+SHA-256-Digest: Eki8LDiDoy82gkR5DqFpU1QQqKKnH2pNPvYaQ7SwCyU=
+
+Name: classes.dex
+SHA-256-Digest: jI1mArrO/PKoOsa3E+HUPFBg3sq/5V2SPNVeOFnhPOE=
+
+Name: res/mipmap-xxxhdpi-v4/ic_launcher.png
+SHA-256-Digest: 7quheaFcaA26BdNaIrHKSqL+pm04b9XbIvbdwf+NX4Y=
+
+Name: resources.arsc
+SHA-256-Digest: enZ4r7DPwuzMIgcHn/q6GGIAn/Vkd9iBZFn+1UFtCpo=
+

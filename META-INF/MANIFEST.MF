@@ -1,0 +1,65 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA-256-Digest: wvxL6Tr/pqmAxjKvvGS0PlL00QNW/nCgXc08qFCAvyc=
+
+Name: assets/www/analysis-ui.js
+SHA-256-Digest: 5dwxkwGNMQrkjbE91Lmm/bTRyBWDKIq5FqABIHH1hTM=
+
+Name: assets/www/analysis.js
+SHA-256-Digest: E34t1iS+F0VHFTj1iKomYRpBOolZetNz9pNRNDJNOKw=
+
+Name: assets/www/app.js
+SHA-256-Digest: EJlqSzj5LSXdIkvnXCCSLCDH7tFwqmBdLtmY+TN4dAU=
+
+Name: assets/www/categories.js
+SHA-256-Digest: lVntgnPLTb1AH3bgBg9ENroG9o+VSx8YBuyvK+ZLrsc=
+
+Name: assets/www/chart.js
+SHA-256-Digest: PFgc/VK2yIX2KPRR9XA2efAUm/F4xi7v88IFgm2rRb0=
+
+Name: assets/www/icons/icon-192.png
+SHA-256-Digest: NTbkh7sqLhXobhmXn3GRbe6kxt+LzOELxRLgQgIN/FI=
+
+Name: assets/www/icons/icon-512.png
+SHA-256-Digest: wAfzQKJZzma9DLtAeUBohb4WLT/sNMlIKVywmEAYluY=
+
+Name: assets/www/icons/logo.png
+SHA-256-Digest: A5U6fsczEB7auDAAnqMN28S7Lj7Gwpw0OiHYg3II5nE=
+
+Name: assets/www/index.html
+SHA-256-Digest: MaPExUW0EuycAutKnQbUhx4YcYgisdyRJIkQTLfWkXs=
+
+Name: assets/www/local-api.js
+SHA-256-Digest: I1T/ZlW3/sXyDtt6pVYheMGgSRIyE294dR2wv0Mi/NA=
+
+Name: assets/www/manifest.webmanifest
+SHA-256-Digest: kiDLSWgjSNVtlQnFZXNpdR59MmJWH0yavgPxydzh6wk=
+
+Name: assets/www/report.js
+SHA-256-Digest: AZbBiYuN/LXtDN+god50GdZTd97Gu2pyWd6Xl2hzF/Y=
+
+Name: assets/www/styles.css
+SHA-256-Digest: BOi7Ua95tfMWXvx/34kZT7+RGhDApoX5/PHD/2Rdj+I=
+
+Name: assets/www/sw.js
+SHA-256-Digest: 4RKpyQrNMPZA1oxUlyGjxldREBAqtL1UtZtgnqgRyDE=
+
+Name: assets/www/theme.js
+SHA-256-Digest: SfvkYGOxE3SOFAprTl0/SPA2jVrohCy83/vEBJNZYmw=
+
+Name: assets/www/vendor/jspdf.plugin.autotable.min.js
+SHA-256-Digest: g92OWuKUNr09PvT0qRUSWzlRJkmUwl3gNZ0/vRBavhU=
+
+Name: assets/www/vendor/jspdf.umd.min.js
+SHA-256-Digest: 5lUfzcMvCdaFOyxRJtGNAdlEfg2mGKQaEevu4PbCDVQ=
+
+Name: classes.dex
+SHA-256-Digest: kI5PlCvLDFZrWOSnsVc1D40L+LNTtIoqLX5bHD9Z9Vs=
+
+Name: res/mipmap-xxxhdpi-v4/ic_launcher.png
+SHA-256-Digest: 1PUbfEaXngOvoyO3fNqANtLn6EAOGwOZLuEq3dcu+Ws=
+
+Name: resources.arsc
+SHA-256-Digest: g4YK6fQ5d2ZsKWcNnb3pvY0rvQQoB0oZLsAONAfqev8=
+

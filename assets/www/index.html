@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Expense Tracker</title>
+  <meta name="theme-color" content="#1a7f37">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
+</head>
+<body>
+  <div id="splash" aria-hidden="true">
+    <i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i>
+    <div class="tile"><span class="ring"></span><span class="ring r2"></span><img src="icons/logo.png" alt=""></div>
+    <div class="word" id="word"></div>
+    <div class="tag">Track &nbsp;·&nbsp; Save &nbsp;·&nbsp; Grow</div>
+  </div>
+  <script>
+    (function () {
+      var w = document.getElementById('word'), sp = document.getElementById('splash'), t = 'Expense Tracker';
+      for (var i = 0; i < t.length; i++) {
+        var s = document.createElement('span');
+        s.textContent = t[i] === ' ' ? '\u00a0' : t[i];
+        s.style.animationDelay = (0.85 + i * 0.07) + 's';
+        w.appendChild(s);
+      }
+      setTimeout(function () { sp.classList.add('out'); setTimeout(function () { sp.remove(); }, 650); }, 3100);
+    })();
+  </script>
+  <header><h1 id="title">My Money</h1><button type="button" id="modeToggle"></button></header>
+  <main id="view" aria-live="polite"></main>
+  <div id="toast" role="status" hidden></div>
+  <nav>
+    <i class="navpill" aria-hidden="true"></i>
+    <a href="#home"><span>🏠</span>Home</a>
+    <a href="#history"><span>🗓️</span>History</a>
+    <a href="#analysis"><span>📈</span>Analysis</a>
+    <a href="#loans"><span>👥</span>Loans</a>
+    <a href="#settings"><span>⚙️</span>Settings</a>
+  </nav>
+  <a href="#add" class="add" aria-label="Add entry"><b>＋</b></a>
+  <script src="vendor/jspdf.umd.min.js"></script>
+  <script src="vendor/jspdf.plugin.autotable.min.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
